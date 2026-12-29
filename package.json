@@ -1,0 +1,22 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "upload:instant": "node upload-videos.js",
+    "upload:scheduled": "node schedule-videos.js",
+    "upload:instagram": "node upload-instagram.js",
+    "videos:fetch": "node fetch-videos.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "ffmpeg-static": "^5.3.0",
+    "googleapis": "^191.0.0"
+  }
+}

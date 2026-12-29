@@ -1,0 +1,9 @@
+node_modules/
+.env
+client_secret.json
+token.json
+instant-upload-results.json
+scheduled-upload-results.json
+channel-videos.json
+instagram-upload-results.json
+/videos
